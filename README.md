@@ -123,3 +123,27 @@ student-placement-management-system/
 B.Tech Computer Engineering
 
 Aspiring Java Developer
+
+## Application Screenshots
+
+### 1. Welcome Page
+![Welcome Page](screenshots/Screenshot%202026-12-29%20233531.png)
+
+### 2. Student Login
+![Student Login](screenshots/Screenshot%202026-12-29%20233628.png)
+
+### 3. Student Dashboard
+![Student Dashboard](screenshots/Screenshot%202026-12-29%20233712.png)
+
+### 4. Student Registration
+![Student Registration](screenshots/Screenshot%202026-12-29%20233732.png)
+
+### 5. Admin Login
+![Admin Login](screenshots/Screenshot%202026-12-29%20233745.png)
+
+### 6. Admin Dashboard
+![Admin Dashboard](screenshots/Screenshot%202026-12-29%20233801.png)
+
+### 7. Management Interface
+![Management Interface](screenshots/Screenshot%202026-12-29%20233820.png)
+
