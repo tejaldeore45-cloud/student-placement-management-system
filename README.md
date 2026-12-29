@@ -75,18 +75,68 @@ student-placement-management-system/
 └── README.md
 ```
 
+
 ## Installation and Setup
 
+### Prerequisites
+
+- Java JDK 24 (or a compatible version)
+- Eclipse IDE
+- MySQL Server
+- MySQL Connector/J
+
+### Database Setup
+
 1. Download or clone this repository.
-2. Install Java JDK, Eclipse IDE and MySQL Server.
-3. Create a Java project in Eclipse.
-4. Import the Java source files.
-5. Add MySQL Connector/J to the Java Build Path.
-6. Execute database/schema.sql in MySQL.
-7. Create a dedicated MySQL user with the required database permissions.
-8. Configure MYSQL_USER and MYSQL_PASSWORD environment variables in Eclipse Run Configurations.
-9. Configure an admin account before using the admin module.
-10. Run WelcomePage.java.
+2. Open MySQL Command Line Client.
+3. Execute the database/schema.sql file.
+4. Create a dedicated database user.
+
+```sql
+CREATE USER 'placement_user'@'localhost'
+IDENTIFIED BY 'YOUR_STRONG_PASSWORD';
+
+GRANT SELECT, INSERT, UPDATE, DELETE
+ON placement_management.*
+TO 'placement_user'@'localhost';
+```
+
+Replace YOUR_STRONG_PASSWORD with your own password.
+
+### Application Setup
+
+1. Create a Java project in Eclipse.
+2. Import the src folder into the project.
+3. Add MySQL Connector/J to the Java Build Path.
+4. Open Run Configurations.
+5. Configure the following environment variables:
+
+   - MYSQL_USER = placement_user
+   - MYSQL_PASSWORD = your database password
+
+6. Apply the configuration.
+
+### Admin Account Setup
+
+The application uses hashed passwords for admin
+authentication.
+
+The AdminSetup.java class provides a method for
+creating an administrator account.
+
+A first-time admin account must be configured
+before accessing the admin dashboard.
+
+### Run the Application
+
+Run WelcomePage.java as a Java Application.
+
+### Project Limitations
+
+- Requires a locally configured MySQL database.
+- Designed as an academic desktop application.
+- First-time admin provisioning requires manual setup.
+- Not intended for production deployment.
 
 ## Application Status
 
