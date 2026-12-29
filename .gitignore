@@ -1,0 +1,30 @@
+# Compiled Java files
+*.class
+bin/
+target/
+out/
+
+# Eclipse configuration
+.settings/
+.metadata/
+.classpath
+.project
+*.launch
+
+# Database credentials
+.env
+.env.*
+config.properties
+db.properties
+
+# Log files
+*.log
+
+# External libraries
+*.jar
+
+# Temporary files
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
